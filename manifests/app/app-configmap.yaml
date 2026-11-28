@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: linkly
+data:
+  APP_ENV: "production"
+  DB_HOST: "postgres"
+  DB_NAME: "linkly"
+  DB_USER: "linkly"
+  REDIS_HOST: "redis"
+  REDIS_PORT: "6379"

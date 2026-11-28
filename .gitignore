@@ -1,0 +1,15 @@
+# Secrets and local environment
+.env
+*.env
+kubeconfig
+*.kubeconfig
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
